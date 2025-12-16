@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6492","Successfully login with valid information","chromium","2025-12-10","passed","2025-12-10","Evershop site login test journeys","login.spec.js","",""
+"","12134","Successfully register with valid information","chromium","2025-12-10","passed","2025-12-10","Evershop site registration test journeys","reg.spec.js","",""
+"","16824","Unsuccessfull registration with invalid information","chromium","2025-12-10","passed","2025-12-10","Evershop site registration test journeys","reg.spec.js","",""

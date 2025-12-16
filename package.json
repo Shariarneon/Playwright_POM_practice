@@ -1,0 +1,26 @@
+{
+  "name": "playwright_pom_automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test --headed",
+    "getReport": " allure generate ./allure-results --clean && allure open allure-report "
+
+  },
+  "keywords": [
+    "\"shariar_neon\""
+  ],
+  "author": "\"shariar_neon\"",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "@wdio/allure-reporter": "^9.21.0",
+    "allure-commandline": "^2.35.1",
+    "allure-playwright": "^3.4.3"
+  }
+}
